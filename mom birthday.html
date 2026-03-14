@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Happy Birthday Amma</title>
+
+<style>
+
+body{
+background:#fff0f5;
+text-align:center;
+font-family:Arial;
+overflow-x:hidden;
+}
+
+h1{
+color:red;
+font-size:36px;
+}
+
+h2{
+color:#cc0066;
+}
+
+button{
+background:#ff4d6d;
+color:white;
+padding:10px 20px;
+font-size:16px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+}
+
+button:hover{
+background:#cc0033;
+}
+
+#gallery{
+display:none;
+margin-top:20px;
+}
+
+/* First photo */
+
+.center-photo{
+display:flex;
+justify-content:center;
+margin-bottom:25px;
+}
+
+.center-photo img{
+width:350px;
+height:auto;
+border-radius:12px;
+border:4px solid white;
+box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Grid photos */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:12px;
+padding:15px;
+justify-items:center;
+}
+
+.grid img{
+width:180px;
+height:auto;
+border-radius:8px;
+box-shadow:0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Falling emojis */
+
+.emoji{
+position:fixed;
+top:-40px;
+font-size:22px;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-40px);}
+100%{transform:translateY(100vh);}
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🎂 Happy 45th Birthday Amma 🥹🥹🥹🎂</h1>
+<h2>April 8, 1981</h2>
+
+<p>Click to see our memories ❤️</p>
+
+<button onclick="showPhotos()">click to view some special memories</button>
+
+<div id="gallery">
+
+<!-- First big photo -->
+
+<div class="center-photo">
+<img src="photo1.jpg">
+</div>
+
+<!-- Photos from photo2 -->
+
+<div class="grid">
+
+<img src="photo2.jpg">
+<img src="photo3.jpg">
+<img src="photo4.jpg">
+<img src="photo5.jpg">
+
+<img src="photo6.jpg">
+<img src="photo7.jpg">
+<img src="photo8.jpg">
+<img src="photo9.jpg">
+
+<img src="photo10.jpg">
+<img src="photo11.jpg">
+<img src="photo12.jpg">
+<img src="photo13.jpg">
+
+<img src="photo14.jpg">
+<img src="photo15.jpg">
+<img src="photo16.jpg">
+<img src="photo17.jpg">
+
+<img src="photo18.jpg">
+<img src="photo19.jpg">
+<img src="photo20.jpg">
+<img src="photo21.jpg">
+
+<img src="photo22.jpg">
+<img src="photo23.jpg">
+<img src="photo24.jpg">
+<img src="photo25.jpg">
+
+</div>
+
+<audio id="song">
+<source src="song1.mp3" type="audio/mpeg">
+</audio>
+
+</div>
+
+<script>
+
+function showPhotos(){
+
+document.getElementById("gallery").style.display="block";
+
+document.getElementById("song").play();
+
+let emojis=["🌸","❤️","🎂"];
+
+for(let i=0;i<10;i++){
+
+let e=document.createElement("div");
+
+e.className="emoji";
+
+e.innerHTML=emojis[Math.floor(Math.random()*emojis.length)];
+
+e.style.left=Math.random()*100+"%";
+
+e.style.animationDuration=(4+Math.random()*4)+"s";
+
+document.body.appendChild(e);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

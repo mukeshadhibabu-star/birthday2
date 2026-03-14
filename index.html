@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Special Surprise</title>
+
+<style>
+
+body{
+background:linear-gradient(45deg,#ffd6e0,#ffe6f2);
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+font-family:Arial;
+text-align:center;
+}
+
+.container{
+background:white;
+padding:40px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
+
+h1{
+color:#cc0066;
+}
+
+button{
+background:#ff4d6d;
+color:white;
+padding:14px 30px;
+font-size:18px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+margin-top:20px;
+}
+
+button:hover{
+background:#cc0033;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎁 I Have a Surprise For You Amma 😅😅🎁</h1>
+
+<p>Family members only ❤️</p>
+
+<button onclick="openBirthday()">Click for Surprise</button>
+
+</div>
+
+<script>
+
+function openBirthday(){
+
+let password = prompt("Enter Family Password");
+
+if(password === "bspm"){
+window.location.href="mom birthday.html";
+}
+
+else{
+alert("Wrong Password");
+}
+
+}
+
+</script>
+
+</body>
+</html>
